@@ -1,11 +1,7 @@
-name: Hello Agile
+on:
+  push:
+    branches: [ dev ]
 
-on: [push]
-
-jobs:
-  say_hello:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Print Hello
-        run: echo "Hello from GitHub Actions!"
+  pull_request:
+    branches: [ main ]
+    # test
